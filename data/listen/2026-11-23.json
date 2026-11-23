@@ -1,0 +1,8260 @@
+{
+ "bundesland": "Nordrhein-Westfalen",
+ "kw": 48,
+ "stand": "2026-11-20",
+ "erstellt": "2026-11-23",
+ "quelle": "online-handelsregister.de/neueintragungsliste",
+ "hinweis": "Nur Kapital- und Personenhandelsgesellschaften. Vereine (e.V.), Genossenschaften (eG) und eingetragene GbR (eGbR) sind herausgefiltert.",
+ "firmen": [
+  {
+   "firma": "AarLev Vermögensverwaltung KG",
+   "gericht": "Aachen",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "AixAi UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AIXSON Holding UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AJ Sports GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AK Bauwerk UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Anjup UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AnKuhl Holding UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AS Energy GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Atrium Projekt GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bestattungen Hilgers GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Birdwave Automation GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Birdwave Holding UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Bookwood Holding GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CKV Concept GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Clean-Air UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DASHI Vermögensverwaltung GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Die Zwei - Dachdeckermeisterbetrieb - GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DM Krankenfahrdienst GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dorsa Alster Energy GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "E.I.S. EnergyInvest Solutions GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ehlikon GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ES Property GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "German Finance and Strategy GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Geschwister Braun Immobilien GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GU-Haus UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Hausmeisterservice Kilic UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Hebagreal Property GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Herzwerk Aachen GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HESCOYA GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HGS Endeavors UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Honnea e.K.",
+   "gericht": "Aachen",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Houben Vermögensverwaltung GmbH & Co. KG",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Houben Verwaltungsgesellschaft mbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "IMC UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Ingenieurbüro Asnaimer GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "INVEST4W KG",
+   "gericht": "Aachen",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "JOSEPAS GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KACHOURI Holding GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lagerpark Immendorf GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LDG Aachen - SF 3 Grundbesitz GmbH & Co. KG",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Linovation GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lütten Immobilien Verwaltungs GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Mark Eich Holding GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Marten Huck UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Middle Earth Barach Verwaltung UG (haftungsbeschrä...",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Middle Earth Tar Miriel Verwaltung GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MK CPTL VNTRS GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Moldmann Beteiligungen UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Mürkens Getränkehandel GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pelters & Mengeler OHG",
+   "gericht": "Aachen",
+   "rechtsform": "OHG"
+  },
+  {
+   "firma": "Pflegeteam Diana Care GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Plank Automobile UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Prameda UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Priebe Holding GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PRIQ Capital GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "proaktiver Invest GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "R&R Grundwerte GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Richtarsky Vermögensverwaltung GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Röhling Holding UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Rothenhäusler Vermögensverwaltung GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SDF Holding GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TA Versicherungsagentur GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VDD Holding GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Velarium Holding GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Verbundwerk Ingenieure GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VNKR Beteiligungen UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Volker Lang UG (haftungsbeschränkt)",
+   "gericht": "Aachen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "WECOIL Petrochemical GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Westbau Projekt GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Yurtoglu Capital Holding GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ZAHA GLOBAL Immobilien GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Zimmermann Verwaltungs GmbH",
+   "gericht": "Aachen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "B&C Wohnen GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CMR Holding GmbH Steuerberatungsgesellschaft Wirts...",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CoolCooking Verwaltungs GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Cortina GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Cross The Red Line GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dolce-Batarda Hagen GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DP Beteiligungs UG (haftungsbeschränkt)",
+   "gericht": "Arnsberg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "EW Immobilie \"Dörpeder Mark Westheim\" KG",
+   "gericht": "Arnsberg",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "Fleetmile UG (haftungsbeschränkt)",
+   "gericht": "Arnsberg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "GreenCluster GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GVC GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "H3 Fenster + Türen GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hild Rheine GmbH & Co. KG",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "HOPPE Kontor GmbH & Co. KG",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "JS E-Commerce GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LJ Digital Solutions UG (haftungsbeschränkt)",
+   "gericht": "Arnsberg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Mörchen Verwaltungs GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Omni Brands GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Oventrop Vertrieb & Service GmbH & Co. KG",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Perso GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Regniet GmbH Steuerberatungsgesellschaft Wirtschaf...",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Saia Maschinen GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Salzer Holding GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Salzer Holding Verwaltungs GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sigra GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SN Spedition & Logistik GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sokkies GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TD Elements Holding GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TZ Immobilien GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VEMCOM Solutions GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ZBD GmbH",
+   "gericht": "Arnsberg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AJXB 2 GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Allgemeine Treuhandgesellschaft mbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ankerort Verwaltung UG (haftungsbeschränkt)",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Botnar Capital UG (haftungsbeschränkt)",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Curve Charging GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Die Fahrschullotsen GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ehrlich Holding GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ESB-Fertiggaragen GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Faulstich Immobilien Verwaltungsgesellschaft mbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FS Management GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GreenGuy Games GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hand in Hand Gabriele Seehusen GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HBM GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hülsmann Garten- und Landschaftsbau GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Klima Duo GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LIVARO Living GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LIVARO Service UG (haftungsbeschränkt)",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "M² Immobilien GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Morgenwert UG (haftungsbeschränkt)",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MP Industriemontagen GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pflugfelder Verwaltungs UG (haftungbeschränkt)",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Projekt Rehburg 3 UG (haftungsbeschränkt)",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Quernheimer Immobilien GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "René Klemm e.K.",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "SCHWARZPLAN Baulotse UG (haftungsbeschränkt)",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Steuerwerk Mensing Steuerberatungsgesellschaft mbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Tegeler & Beekmann Holding GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Trailer Service-OWL UG (haftungsbeschränkt)",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "TRUTZ GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VIP Express Partner GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Warner Holding GmbH & Co. KG",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Warner Verwaltungs GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Weser Nova UG (haftungsbeschränkt)",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "ZM Immobilien und Bau Service GmbH",
+   "gericht": "Bad Oeynhausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bright Interface GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Cesar Projekte UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Darwish Al Zaiter UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DIH GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Friedrich Projekte UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Heinrich Projekte UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Ida Projekte UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "INB System GmbH & Co. KG",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Julius Projekte UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Karliczek Verwaltungs GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Klottenburg GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kvithni Holding GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ludwig Projekte UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "My Europe DMC UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Paula Projekte UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Perfect Car GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PES Pflege Erfolgssystem GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PST Audit GmbH Wirtschaftsprüfungsgesellschaft",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PUNZE Metalltechnik e.K.",
+   "gericht": "Bielefeld",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Ravensberg Capital GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rosenstein Bau GmbH & Co. KG",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "SA Padel GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Samy Capital GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Scentoni GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "smartENERlytics GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sparrenburg 007 Vorrats-UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Sparrenburg 008-Vorrats UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Tana Germany GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Tepe & Tepe Holding GmbH",
+   "gericht": "Bielefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Tex Vision UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Theodor Projekte UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Ulrich Projekte UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Viktor Projekte UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Weihrauch Tech UG (haftungsbeschränkt)",
+   "gericht": "Bielefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "A & K Holding GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Agrar KSL GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Allesraubkatze GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Apext GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Armbrust Verwaltungsgesellschaft mbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AstroFace UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "B3 Immobilien Verwaltungs GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Barcellos da Silva GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bimai Reformer Pilates GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BMA Industriekletterer GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Coreline Distribution e.K.",
+   "gericht": "Bochum",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Cute Community gUG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Dachdeckermeister Konow GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DAPALO Immobilien GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dekoschik GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dobreva Molecular UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Fin2you UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Fixworld UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Focus Packaging Solutions GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GERA GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "IMAS Ventures Holding UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Immo GE Verwaltungs GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Internetdienstleistungen Akkoc e.K.",
+   "gericht": "Bochum",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Inverter - Guard Europe UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "IteraVex AI UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Karakus Consulting UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "mattt e.K. Inhaber Thorsten Rölleke",
+   "gericht": "Bochum",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Moha e.K.",
+   "gericht": "Bochum",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "MS Handels GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "NACR Sports UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "NovaCompass UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "r+ IP UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Rollisse GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ruhrstrom Elektrotechnik GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ServGo UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "SKoperations GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "STARK Werkzeugmaschinen UG (haftungsbeschränkt)",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "U&you MVZ Urologie Bochum GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Verbundwerk Energy GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Veveus GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Warnath GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Willibär GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "XPT Group Beteiligungs GmbH",
+   "gericht": "Bochum",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Yambol Markt UG",
+   "gericht": "Bochum",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Amana Holding GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Amin UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "asano GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bauer-Automaten UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Canao Technologie und Services GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Cani Holding GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Casino Plus GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dartenne Immobilien KG",
+   "gericht": "Bonn",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "DB-E GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Deutscher Audit Campus GmbH & Co. KG",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Devbro Studio UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "dhpg transaction GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DILNEX UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DS Beteiligungs UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "EM Wohnwerte Development GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Fideno GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gastronomie Ying GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gentz Digital UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "GlanzWerk Hotelreinigung GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GM Invest UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "IHK Bonn/Rhein-Sieg Projekt gGmbH",
+   "gericht": "Bonn",
+   "rechtsform": "gGmbH"
+  },
+  {
+   "firma": "Iskrify UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "K3partners GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kessel Familien KG",
+   "gericht": "Bonn",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "Klinkhammer Projektbau GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kropp & Franzen Versicherungsmakler GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LeLou GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LHMB Real Estate GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "medikom UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Mohr Frischemarkt Alfter GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Moskopp Holding GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nandus Consulting UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "NTWSH GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PHIMANA KG",
+   "gericht": "Bonn",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "PVA3BL GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Real Invest Bonn GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RheinAgent UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Rhenova HealthTech GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RIA BUILDING GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "S & K Immobilien KG",
+   "gericht": "Bonn",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "Soliment Bau GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "solvbactopur GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TakenCare GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "vD Hausverwaltung UG (haftungsbeschränkt)",
+   "gericht": "Bonn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "WerteService GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "YAFA Transport Service GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "zackit GmbH",
+   "gericht": "Bonn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Autohaus Mitteldorf Geschäftsführungs GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "avoa dental GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Aytron Truck Parts & Services GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CPM Holding GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DS ClinOps Consulting GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Elektrotechnik Lorenz GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Emmel Immo GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ESedi GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gartenglück GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Huber & Bartel Holding UG (haftungsbeschränkt)",
+   "gericht": "Coesfeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "HubHelden24 Verwaltung GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Jungkamp GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Leon Wilmers Holding GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Letter Bruch Legehennen KG",
+   "gericht": "Coesfeld",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "M180 Capital GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MaMa Immobilien GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "NH Logistics Holding GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nonie GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pooth Beteiligungsgesellschaft UG (haftungsbeschrä...",
+   "gericht": "Coesfeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Quant Concepts GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rebhuhn Vermögensverwaltung UG (haftungsbeschränkt...",
+   "gericht": "Coesfeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Schaften Leasing GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SDTB NVZ Schwerte Letmather Strasse GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SMH MobiCon GmbH & Co. KG",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Spraier Energiesysteme GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Steinberg Verwaltungs-GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "tara health GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Trinity Global UG (haftungsbeschränkt)",
+   "gericht": "Coesfeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "WT Immobilien GmbH",
+   "gericht": "Coesfeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "111Galery Rent A Car GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "A & E IMPERATORE GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "A&S Bau Service UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AK Bau GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Al Boden Innenraum Service GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Alpecta Transport & Logistik GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AMW Karosserie Lackierung und Fahrzeugservice GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AS Immobilien und Projektentwicklung GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Asando Energy GmbH & Co KG",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Asando Energy Verwaltungs GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Aurum Gerüstbau GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Botergo GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Carcast GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CateFit GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Deans Highlight Minimarkt GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "deineFasssauna GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dr. Hartmann Immobilien GmbH & Co. KG",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Dumitroff Holding UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "E1 robotics UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Eisenschild Security GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Elka-Tech Bau & Sanierung GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ENLOG UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Fairness Projektentwicklung GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FaMo Tech GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FleetGo UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Fleischzentrum Selm GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Freiberg Immobilien GmbH & Co. KG",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "GlobalMove Transport UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "GMK Brands UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Goldbörse GmbH Dortmund",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gruson Holding GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "H & H Bauform GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "H.H. Wohnprojekt 64 GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "H.H. Wohnprojekt 65 GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HANSA Bahn & Sicherung GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HFM Immobilien KG",
+   "gericht": "Dortmund",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "IMFOX GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "JKWD Holding UG (haftungsbeschränkt) & Co. KG",
+   "gericht": "Dortmund",
+   "rechtsform": "UG & Co. KG"
+  },
+  {
+   "firma": "KANI Investment Holding GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KB Bau & Immobilien GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KBS - Verwaltungs GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Limanmera Innen- und Außenputz UG (haftungsbeschrä...",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Living Assets West GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lumetra Service UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Lumiar Ventures UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MarketingPiloten GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MC Trading UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MDT Grundstücks UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Moving Monsters UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Noble Skin GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "NORD RHEIN SANIERUNG GMBH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Optima Transport GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Orphé Invest GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Panta Spielhallen GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Paul Keller Holding GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pottwal Enterprises GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Prime Malerbetrieb GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Prime Properties GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Prohl Beteiligungsgesellschaft UG (haftungsbeschrä...",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Ribicon Vertrieb GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rosendahl Bau GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Scheibe Industrial Automation GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Solon GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "sOS socialsociocratic Operating Systems gGmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "gGmbH"
+  },
+  {
+   "firma": "Spedition Plaxx GmbH & Co. KG",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "STEUERBERATER Schöbel GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "the better green SERVE GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Therapiezentrum Gartenstadt GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Voltprima UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Wesselbaum Holding UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "WiMeir UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "WMD Holding GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "X Solutions Service GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "y6holding UG (haftungsbeschränkt)",
+   "gericht": "Dortmund",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "YILCO GmbH",
+   "gericht": "Dortmund",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AHA Holding GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Alluvion Beteiligungs GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AnKa Immobilien UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AnkaWin GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ARO InvestCo GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bash Mobility UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Birkhoff GmbH & Co. KG",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Blackhere UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Braun Immobilienverwaltungs GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Breuer Holding GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Brüggemann Holding GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Brüggemann Immobilien GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CDG Holding GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CDuyar Holding UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Da Vinci Krankenfahrten GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Darrelmann Asset Management UG (haftungsbeschränkt...",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "David Walther lndustriesoftware GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Easy´s Fahrschule GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "EBTA UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "EEMA Immobilien GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Elektrotechnik Limp UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Fahrzeugkultur Bauer UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "FARAN Holding UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Feldkamp Projektentwicklung und Bau GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Frischecenter Rywotzki GmbH, Duisburg",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Fulmora Media UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "HD&A Lüftungs Service UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Hygienic-Clean Dienstleistungen UG (haftungsbeschr...",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Kadlec OHG",
+   "gericht": "Duisburg",
+   "rechtsform": "OHG"
+  },
+  {
+   "firma": "Keßner Holding GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kierdorf Bero UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Kierdorf Bero Verwaltungs- und Beteiligungs UG (ha...",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Kinderleicht Rhein-Ruhr UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "KKV Holding GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Koko Kome GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LS Concept Bau UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Lumi Immobilien GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MH Speldorf Vermietungs GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MVZ am Tor 1 GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MW Immobilien GmbH & Co. KG",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "MZ Bau GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Neutor Galerie Beteiligungsgesellschaft mbH & Co....",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Niklas Holding UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Oskar-Jäger-Straße Beta Projektentwicklungs GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Parsival GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Physiotherapie Ostwald GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Resanexpert Isolier- und Abdichtungstechnik GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rosen Import Export & Bau GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sementic UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "SL Food Service Verwaltungs GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "St. Johannes Immobilien GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Stefan Dach & Hausbau UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "STH Consulting GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TKT Business Solutions GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ucar HDL GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Unitgrid GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "W. Campus VG Immobilien GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "WACO Management GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Weisender AI Solutions UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Werkstatt Weinberg GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wissollstraße 60-62 GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wolfski Verwaltungs GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "WupperLiving GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "YOMAVI GmbH",
+   "gericht": "Duisburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "YRJ Bauvermittlung UG (haftungsbeschränkt)",
+   "gericht": "Duisburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "COLOSSEUM business UG (haftungsbeschränkt)",
+   "gericht": "Düren",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "dailytalents GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DRAGON Corporation GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Erft Automaten UG",
+   "gericht": "Düren",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Frohnhof Agrar GmbH & Co. KG",
+   "gericht": "Düren",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Golden Key GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Golden Life GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Günter Rüssel Omnibusbetrieb GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HVS GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Katerina Automobile GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "L&D Holding GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ndt-inspec GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Neffelbach Apotheke Diana Mertens e.K.",
+   "gericht": "Düren",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Paul & Urban Gebäudetechnik GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "rurblanc UG (haftungsbeschränkt)",
+   "gericht": "Düren",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Sixteenhoursleft 365 GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TS Metallhandel Europa GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wirtz Ventures GmbH",
+   "gericht": "Düren",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "YAVU Horse Racing UG (haftungsbeschränkt)",
+   "gericht": "Düren",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "2M Consulting GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "30 T Future GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "A&C Europe Fashion GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "A&V Versicherungsmakler GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AAAI Ventures UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AC Pharma Medicals GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ACK Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AFELION GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ak Apps UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Aldormann GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Amate UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Andrevski UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "ANOX Management GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Anthea Holistic UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Anyrent Verwaltungs UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Aquaro GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Arc & Soul Atmosphere GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ariel Omidi Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Arrow Invest Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Arsalan Logistik UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Assistenz Medis UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Atlas Nexus GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Aufmwasser Holding UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Australian Brands Alliance Europe UG (haftungsbesc...",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Autohaus Prime GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "B & L Real Estate Solutions GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Badsanieren24 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BARTU Capital UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Bento Box MEP GP GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blitz D26-71 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blitz D26-74 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blitz D26-75 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blitz D26-76 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blitz D26-78 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blitz D26-79 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blitz D26-80 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BLTN GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BOLDBRANDS CS Verwaltungs UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "BrickTech GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bullit Projekt GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CA Capital GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Cesmeci Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CIMBERA Family Office GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CJR Renewables Germany GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Conrath Invest Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CONSAMA Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Corendon Hotels Exploitatie Germany GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CS Zukunft GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "D & S Gastro 24 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "D.911 Management Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dalgas Voss GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DAVIDI-Werkzeugtechnik Beteiligungs GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DB Rheinblick GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DELNOVA GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "denusta UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DETRA Engineering GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DEVGRU Development GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DGBpro UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Diamant 327. GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dr. Mertes Consulting GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dr. Offergeld Advisory GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dr. Schmidt Vermögensverwaltungs UG (haftungsbesch...",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Dragamo GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DreamCraft UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DreiG Beteiligungs UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DROP Laboratories GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DUS Cars GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DUS IO UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Düsseldorf Capital Holding UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DWC Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Eloumi AI Solutions GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ELTATEC GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "EMKAVIS UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Energieversorgung Ratingen UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Enfriends Capital Holding UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "ENRG GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Euro Trading GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Eurolinex GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Euronova Tech UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Fairway 1 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Falkenegg Ali GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Felix Schmidt Beteiligungs UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "FF Management Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FIT Kölleda Energy Storage GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FIT Lemförde Energy Storage GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FIT Mittweida Energy Storage GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FLUCHTPUNKT UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "FMD Fotostudio mieten UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Fränki GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Friterie Danielle UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Funk Holding UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Galaxium DE UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Gebr. Stump und Damberg GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GENOVELLA GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GMO Management Consult GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gottwalt Invest Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Grätz Wirtschaftskanzlei GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gresgying Digital Technology Germany GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HA Al-Asadi UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "HAVA Technology GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HB Ski- und Boardershop GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HERZOG Wohnmobile UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "HFP14 Holding UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Hilker Consulting GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hillebrand Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HJO-Ventures GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HY GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Iktis Technology UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Immo Verwaltung Rheinland GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Injektor-Turbolader Service GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Jingdong Retail Germany GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Just Social Agency Verwaltungs-GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kalq AI GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Karuki GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KAWA.SKA GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kevin Funke Projekt UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "KLEINVITA GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kraken Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Krankentransport Schmitz GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kronen 3343 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LANGER Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lashod GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Levitan GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LM-Weiner GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "lmpressic Partner GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LOGHUB Logistic Solutions UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Lumi Hilft GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Maaßen Immobilien GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MaSaMe Zwei GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Mayah GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Me&Mo GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MediAssist Solutions GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Meisen & Klingbiel GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Mit Perspektive Unterwegs GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Mixaro GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MM Invest GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MODERA Bau GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Morabiti Real-Estate GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MVZ für Dermatologie am Kopstadtplatz GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MY Protection UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "N & B Immobilien GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nautilus GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "navyra GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Neko Health DUS Königsallee GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nesta GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "NOA Bau GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "NordBaltix Core UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "NOVA Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Octagon W GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ohlinger und Freiherr UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Olon GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "onestone Beteiligungs GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Orange Capital Partners DE GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pankratio Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pauen Automotive GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Peregrine Exotik GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "pertus 217. GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "pertus 218. GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pferdepraxis am Flughafen GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pflegedienst Lebenswerk Kinderintensivpflege GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PFLEGEUNION Ratingen Alltagshilfe UG (haftungsbesc...",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "picture suite GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Planium Engineering GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Posture GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Predly Beteiligungs GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "R.S. Engineering GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RAE Foundation Verwaltungs UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Responsalis GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rheinland Invest GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rheinlimo GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RheinMove GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rheinsee 1271. V V GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rheinsee 1277. V V GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rheinsee 1279. V V GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rheinsee 1280. V V GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rheinsee 1281. V V GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RheinSped Logistik GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RheinStep UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Rifys GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RingGuardian GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RM Hochbau GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rocheville Essence GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rothwald Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rotor 325 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sabine Finkmann Technology GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Salhab Immobilien Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sapientora Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SaRo Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sarvento UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Savu UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "SB Beteiligungen Verwaltung UG (haftungsbeschränkt...",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Schiffarth Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Schürings Holding UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "SEELENWÄRMER GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SempreAI GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SENEO INTELLIGENT TECHNOLOGY GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sentrix Code GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sesterio GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Simple Adjust GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SKG Studentmix Beta GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sky Jeans GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SMAK Supplements UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Speed-Clean GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sprint Line GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Steinzeitwerk GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Storax Solutions GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "StrukturA beteiligungs-UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Stübbener Straße 80 Verwaltungs UG (haftungsbeschr...",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Sunbang Technology GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Supianek Service GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Taj Holding UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Tectara UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "THAGO FM Solutions GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Tioxhua Material GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TK Elevator Europe Holding GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TROS Digital UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "TSB ENERGY GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "UC Ultra Cars GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "UK12 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "UK3 GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "UP&CO GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "URBAN CASA Immobilien GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Valmer UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Velora logistics GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VeroGard Sicherheitsdienst GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Veselin UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "VEYRENTO GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VF International GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Vidario GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "viposit Consulting GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VRVM Holding UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "WASH & DRIVE GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Weiss Ausbau GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wing & Kai GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wir sind da! Transporte GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "WorkMeOut GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "WSTND GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wundkollektiv GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "YUVA Rösterei GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Zasco UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Zeilo Retail GmbH",
+   "gericht": "Düsseldorf",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ziser Investments UG (haftungsbeschränkt)",
+   "gericht": "Düsseldorf",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "„Werk 300\" Verwaltungs UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AFRIDI Capital Holding GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AK Power Performance UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Akkurat Bauüberwachung GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "archiinet UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Atlas Sicherungsservice GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Augenärztliche Partnerschaft Bad Honnef",
+   "gericht": "Essen",
+   "rechtsform": "Partnerschaft (PartG/mbB)"
+  },
+  {
+   "firma": "Auth & Kollegen Partnerschaft Steuerberatungsgesel...",
+   "gericht": "Essen",
+   "rechtsform": "Partnerschaft (PartG/mbB)"
+  },
+  {
+   "firma": "Auxilia Hilfsmittelversorgung Deutschland GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bahsi Holding GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BB-Ventures GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Biernath & Song PartG mbB",
+   "gericht": "Essen",
+   "rechtsform": "Partnerschaft (PartG/mbB)"
+  },
+  {
+   "firma": "BlitzGo GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bona Consulting GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "David seine Holding UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Dayoub Mobility GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DeepFlex IT UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "ElektroVISIO GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Floufle Essen GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Global Humanitarian Foundation gGmbH",
+   "gericht": "Essen",
+   "rechtsform": "gGmbH"
+  },
+  {
+   "firma": "GoldenBetreuung GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GoodCoup UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "GST Gleis- & Sicherungstechnik GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HA KAA GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Haji's Halal food GmbH & Co. KG",
+   "gericht": "Essen",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "HausWerk - Werk, das Werke schafft. UG (haftungsbe...",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Herzhaushafen GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hilfe zu Hause Service UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "HSL Holding UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Humanitas Hauswirtschaft GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ID Investment GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ideal Asset Management GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Immobilienmanagement Gerstner GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ingenieurbüro Gassen Partnerschaft",
+   "gericht": "Essen",
+   "rechtsform": "Partnerschaft (PartG/mbB)"
+  },
+  {
+   "firma": "IXG - International Expert Group UG (haftungsbesch...",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "JDX Ventures GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "JUNMA GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "King Travel UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Kontext: Höhle Holding UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "LAF Gastronomie GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "M & W Mietwagen GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "M.A. space GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MADOTA UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MAP Ventures UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Matoshi UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Monavi Möbel GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MXP Bremen GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "N²M Holding UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "New Cheng Europe GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nexavor GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pottcoder UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Preevillz UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Puls.IC GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "R.M. Holding UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "RevierHerz Pflege GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ROCVAR GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RS Immo GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ruhr Blue Holding GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ruhrkontor Management GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "S wie Schnell GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "schuNa GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Skipper Capital GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sommer Holding GmbH & Co. KG",
+   "gericht": "Essen",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Stoltenberg Elektrotechnik e. K.",
+   "gericht": "Essen",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "TJ Performance GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Triwerk Bau Holding GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "two sixty Gewerbeimmobilien GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Two Sixty Investment GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Two Sixty Treuhand GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "two sixty Wohnimmobilien GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Vennora UG (haftungsbeschränkt)",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Wayoflife + Holding GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wegner Beteiligungen GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Weiße Elfen Hattingen gemeinnützige UG (haftungsbe...",
+   "gericht": "Essen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Windpark Großes Holz GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Winterdienst Plus GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "WortSchatz Partnerschaftsgesellschaft",
+   "gericht": "Essen",
+   "rechtsform": "Partnerschaft (PartG/mbB)"
+  },
+  {
+   "firma": "ZER Equipment GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Zimmerei und Holzbau Hartbecke GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ZUK BAU GmbH",
+   "gericht": "Essen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "A-Z Dekoration UG (haftungsbeschränkt)",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AALPI Sanierung + Entkernung GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Aroma 24 GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AT-Küppers GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BlueBase Handelsgesellschaft mbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Calleone GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CapIQ UG (haftungsbeschränkt)",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Dentheon Bochum GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dudda Immobilien GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Eduvia International GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "EGO PLUS GMBH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Emscher Energietechnik UG (haftungsbeschränkt)",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "eXact Rail GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ferenc GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "G11 Immobilien GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GlassKlar Mobil UG (haftungsbeschränkt)",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "IBF hilft gUG (haftungsbeschränkt)",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Jimmy Supply Chain GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kamphausen Projektmanagement GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Klein Bäder&Energie GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Laiq Holding UG (haftungsbeschränkt)",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Luxander GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "M&Y Service UG (haftungsbeschränkt)",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "make good. GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Meshgroup Dorstener GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MPA Maschinen- und Anlagenbau UG (haftungsbeschrän...",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MST Holding UG (haftungsbeschränkt)",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Multimodalis GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pflegedienst Rose GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Solarprofis BA UG (haftungsbeschränkt)",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "SRS GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Stützpunkt UG (haftungsbeschränkt)",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Tagespflege Gänseblümchen GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Team Stech Pflegekompetenz GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Thermo-Work GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Uphues Garten & Landschaftsbau GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Verus Gebäudetechnik GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Westimo Holding GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Zermane Europe Car Rental GmbH",
+   "gericht": "Gelsenkirchen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Abdichtungsmanufaktur GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "B&P Asset Management GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Brüll Energiesysteme UG (haftungsbeschränkt)",
+   "gericht": "Gütersloh",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DURKOPP Sales GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ecomvinience GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Garagenpark.de GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HoBiLe GmbH & Co. KG",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "HUNDGESUND GmbH & Co. KG",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "JB Holding GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "JH Vermietung e. K.",
+   "gericht": "Gütersloh",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Jolan Eggers Holding UG (haftungsbeschränkt)",
+   "gericht": "Gütersloh",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "KH Verwaltungs GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lotto & Tabak Nergiz UG (haftungsbeschränkt)",
+   "gericht": "Gütersloh",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "M & J Invest 1 GmbH & Co. KG",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "M & J Invest 2 GmbH & Co. KG",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "M&J Energie Verwaltungs GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MX Venture GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nexfloo Systems GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pieper Immobilien UG (haftungsbeschränkt) & Co. KG",
+   "gericht": "Gütersloh",
+   "rechtsform": "UG & Co. KG"
+  },
+  {
+   "firma": "RBRTF Holding UG (haftungsbeschränkt)",
+   "gericht": "Gütersloh",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Riccardo Thonke e.K.",
+   "gericht": "Gütersloh",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Rüpp UG (haftungsbeschränkt) & Co. KG",
+   "gericht": "Gütersloh",
+   "rechtsform": "UG & Co. KG"
+  },
+  {
+   "firma": "SL Service UG (haftungsbeschränkt)",
+   "gericht": "Gütersloh",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Surikate GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wahlemann Immobilien Bau GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wahlemann Immobilien Finance GmbH",
+   "gericht": "Gütersloh",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "YLUT Ventures UG (haftungsbeschränkt)",
+   "gericht": "Gütersloh",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Aura Bau & Garten UG (haftungsbeschränkt)",
+   "gericht": "Hagen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Aurovar Studios UG (haftungsbeschränkt)",
+   "gericht": "Hagen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Bites UG (haftungsbeschränkt)",
+   "gericht": "Hagen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "CarMar Immobilien GmbH",
+   "gericht": "Hagen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Cavusoglu GmbH",
+   "gericht": "Hagen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "EXRAGOS Kfz-Gutachten UG (haftungsbeschränkt)",
+   "gericht": "Hagen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "HeGo Immobilienverwaltung GmbH",
+   "gericht": "Hagen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MergeMinds & Data UG (haftungsbeschränkt)",
+   "gericht": "Hagen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MHM Verwaltungs GmbH",
+   "gericht": "Hagen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nick&Namin Holding UG (haftungsbeschränkt)",
+   "gericht": "Hagen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "OMAC GmbH",
+   "gericht": "Hagen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Praxindo GmbH",
+   "gericht": "Hagen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Stadtladen OH UG (haftungsbeschränkt)",
+   "gericht": "Hagen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Tempus Renovierung UG (haftungsbeschränkt)",
+   "gericht": "Hagen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Walder Invest UG (haftungsbeschränkt)",
+   "gericht": "Hagen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Alga Immobilien GmbH",
+   "gericht": "Hamm",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Besitzunternehmen Weßelmann e.K.",
+   "gericht": "Hamm",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "deviata GmbH",
+   "gericht": "Hamm",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Engineered Fiber Solutions GmbH",
+   "gericht": "Hamm",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Innenausbau Nobel & Schepers OHG",
+   "gericht": "Hamm",
+   "rechtsform": "OHG"
+  },
+  {
+   "firma": "IPEK24 GmbH",
+   "gericht": "Hamm",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KemsalTec UG (haftungsbeschränkt)",
+   "gericht": "Hamm",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Krankenfahrten Mengü GmbH",
+   "gericht": "Hamm",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ObjektService Unna GmbH",
+   "gericht": "Hamm",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Paledo Unna GmbH",
+   "gericht": "Hamm",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sila Thaimassage UG (haftungsbeschränkt)",
+   "gericht": "Hamm",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "VET-NEA GmbH",
+   "gericht": "Hamm",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "251. MVB Beteiligungsgesellschaft mbH",
+   "gericht": "Iserlohn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "8. MVB Beteiligungen GmbH & Co. KG",
+   "gericht": "Iserlohn",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "9. MVB Beteiligungen GmbH & Co. KG",
+   "gericht": "Iserlohn",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "ALFA Europe Services GmbH",
+   "gericht": "Iserlohn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "JE Gebäudemanagement GmbH",
+   "gericht": "Iserlohn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lebensmittel Schilling e.K.",
+   "gericht": "Iserlohn",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Lösch Immobilien GmbH",
+   "gericht": "Iserlohn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lübkes Apotheken OHG",
+   "gericht": "Iserlohn",
+   "rechtsform": "OHG"
+  },
+  {
+   "firma": "pecunia GmbH",
+   "gericht": "Iserlohn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Physis Gesundheitskonzepte UG (haftungsbeschränkt)",
+   "gericht": "Iserlohn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "STH Stahlhandel & Logistik GmbH",
+   "gericht": "Iserlohn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TRS-Bau GmbH",
+   "gericht": "Iserlohn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Welvaere GmbH",
+   "gericht": "Iserlohn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "WinWheel UG (haftungsbeschränkt)",
+   "gericht": "Iserlohn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AB Mining GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AC van Bebber Verwaltungs GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Aktuelldata Consulting GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ASR Sicherheitstechnik GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bald Logistics GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Baum & Bonheur GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BeltWorks GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bergstein Dienstleistungen GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Besanger GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Beteiligungsgesellschaft Stadt Rees mbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blinn Vermögens- und Verwaltungs GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bochina Elara Vermögensverwaltungs-GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Brecht Immobilien GmbH & Co. KG",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "CLTC Campus UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Dachdeckers Digital UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Daniel van Bonn e.K.",
+   "gericht": "Kleve",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Delfio GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DNKM GmbH & Co. KG",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Elektrokraftwerk e.K.",
+   "gericht": "Kleve",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Erste Neyenhuys Verwaltungs GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Fischer Holding GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Furore by David Grigo GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GEK Gewerbe Einkaufskontor UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Gnann Grundbesitz GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "H & M Consulting OHG",
+   "gericht": "Kleve",
+   "rechtsform": "OHG"
+  },
+  {
+   "firma": "Habana Franchise GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HaGo IT GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hakvoort Grundstücksverwaltung GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hilbers GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HM-Projektwerk GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hubertus Hof UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Janson Immobilien GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KILY UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Koebank GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kolay Markt GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KRONENFELD Fulfillment & Logistik UG (haftungsbesc...",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Kuypers Holding GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "L+L Agri UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Magnurco UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Malte Vennemann Capital UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Metropole Classic Cars GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MUC Padel GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Neue deutsche Esskultur UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "NKS Beteiligungs-GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Origo Immobilien GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pro-Invest-Executive GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Protherm Gebäudetechnik OHG",
+   "gericht": "Kleve",
+   "rechtsform": "OHG"
+  },
+  {
+   "firma": "Rossinova Verwaltungs GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RWG Holding GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Schreibers GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Service Wohnen Königshardt GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Solevaro Energien UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Stromnetzgesellschaft Uedem GmbH & Co. KG",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Stromnetzgesellschaft Xanten GmbH & Co. KG",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Stromnetzverwaltung Xanten GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SynoraUp Solutions UG (haftungsbeschränkt)",
+   "gericht": "Kleve",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "terrascope Infrastructure GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Theranometrics GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Weiße Elfen KLM gGmbH",
+   "gericht": "Kleve",
+   "rechtsform": "gGmbH"
+  },
+  {
+   "firma": "Zweite Neyenhuys Verwaltungs GmbH",
+   "gericht": "Kleve",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "5F Investment GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "a10n UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AA Rhein Gebäudeservice UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Aichinger Invest GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AIRE Objekt 44 Beteiligungs GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Altstadtsee 786. V V GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Altstadtsee 787. V V GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Altstadtsee 788. V V GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Altstadtsee 789. V V GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Altstadtsee 790. V V GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Altstadtsee 791. V V GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Altstadtsee 792. V V GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Altstadtsee 793. V V GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Amenta Holding UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "amesservices UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Amperion Energy GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Amrhein Impact Capital GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ARDOUNA food GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Art-Invest Helmut New Investments GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Atheneum Sports UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Bahn-Partner24 GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Baritc UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Baugeschwister GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Baumverstand UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "BBG Baugesellschaft GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Beigel Franchise GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Belafkih UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "BellaFauz Élégance UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "bh audit WPG mbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blitz K26-89 GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blitz K26-90 GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blum Beteiligungen GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bodenburg Unternehmensberatung und Controlling UG...",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Bona Beteiligungsgesellschaft mbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bosbach & Gottschalk UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "BR Infra UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Breuer Car Service GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BRUEGG GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "C & S Projektentwicklung GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Canal+ Germany GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CAPENCA GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Carshine Dilekmen GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Cat & Frog Capital GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CCSI Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Cessur Services GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Clean Concept Plus GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Communovia GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CQ Eschweiler I GmbH & Co KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "CTI Systems GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CTN Holding UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Dacksy Labs UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Dannat Holding UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DataLoomX365 GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DD BREWING GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Deerns High Tech Ingenieure GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Deltonia Immobilien GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Demi Office UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DentalNow.digital Software GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Deprez GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DermaScan360 GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DGSP Deutsche Gesellschaft für Städtepartnerschaft...",
+   "gericht": "Köln",
+   "rechtsform": "Partnerschaft (PartG/mbB)"
+  },
+  {
+   "firma": "DHC Die Hühneraugen Cosmetics GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DINO-vet GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DiValore Capital GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "doctormic UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DORVEL GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Doyuk GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Dr. Ritter GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DualRooms UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Dunkelmann Immobilien GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Durata GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Durojet GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "E.Tuncer Lohn GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Edvance GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "EIGHTEV GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "einsnullwerk Sascha Wilsing e.K.",
+   "gericht": "Köln",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Ennenbach Verwaltungs UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "ERZ 11 GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ETL Schürholz & Kollegen GmbH Steuerberatungsgesel...",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "EVO 653. UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Fahrrad Schneider GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FBNM UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "FFP FutureForm Projekt GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Filkorn GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Finanzpartner Behrens & Bähre GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FOB Holding UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "FOGTEC Holding-GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Frericks Immobilien GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Füngeling Beteiligungsgesellschaft mbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Füngeling Vermögensverwaltung III GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Fußhöller & Jeschke Schornsteinfeger GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "G Digital GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "G&J Transport GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gadebusch Dienstleistungs GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "GAPS UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "GBD Management GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "GDI Industrie Service GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gelateria Martini dal 1901 UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Ghahramani Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GilaNova GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Goldpfeil Prime Logistik GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GOOGMANN GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Green Doostdar Solutions UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "GreenStruct UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "GWD Getränkewelt Dünnwald GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Haase Ventures GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hagedorn Verwaltungs GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hamian Haustechnik UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Hanke Vermögensverwaltung GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HBV GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Hellmann Immobilien UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Her Money GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HETZL Integral Solutions UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Hipls Nutrition GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hirsch-Apotheke Gissinger OHG",
+   "gericht": "Köln",
+   "rechtsform": "OHG"
+  },
+  {
+   "firma": "HYDS GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Impfbesteck Automa-dix GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Imre Bakery & Food GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Intelligent Travel Technology UG (haftungsbeschrän...",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "InvesTra UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "IZAVU GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ja Go Immobilien GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ja Go Rodenkirchen Immobilien GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "JAM Security GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "JPL Invest UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Kalinowski Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kalscheurer Hof Grundstücksverwaltung GmbH & Co. K...",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kalscheurer Hof Verwaltungs-GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KarriereWerft GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kisaka GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KJH Plus GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Klempnow Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Krämer-Hausservice UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Kristall 333. GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kühnen Familienholding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LD Media GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Leco GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LEMIKOS GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lensal Automation e.K.",
+   "gericht": "Köln",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Levve GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LGS Living Green Solution GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LHD Betreuungs- und Hauswirtschaftsdienst UG (haft...",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Lianos Personalmanagement GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "LIGA INVEST GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lilium Capital GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Looly UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Love A Ride GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ludus Arena UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Luvily GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Luwinski Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "M-Rack GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "M24 Immobilien UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Magellan X Holdings UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MAI Seven Vision UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Mangold Batteriespeicherpark 2 GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Marco Brungs Streetfood & Catering UG (haftungsbes...",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Marco Lankes Besitzgesellschaft GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Maskus Immobilienentwicklung GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Massabau UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Matchmox GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MAV GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MB Core Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MD Technik & Media UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "mecorad radar technologies GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Meista Döna UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Menschpunkt GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MF Beteiligungsgesellschaft mbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Michael Korthaus e.K.",
+   "gericht": "Köln",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Michael Thull tac-Lackierzentrum GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Milly Billy GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Mix Markt 251 OHG",
+   "gericht": "Köln",
+   "rechtsform": "OHG"
+  },
+  {
+   "firma": "MMM Projekt GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Mohajer Vermögensverwaltung GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Mooniter UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Moveline Logistik GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MOVERAIL UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MWC Verwaltungs GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "N. Ulrich Beteiligung UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Nadine Kosak GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nahid GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Natürlich Schule Ville gGmbH",
+   "gericht": "Köln",
+   "rechtsform": "gGmbH"
+  },
+  {
+   "firma": "NEUBAU VS GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Neudrommenhof Handels-GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "NoaHomes GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nour GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Novalis Digitalgesellschaft UG (haftungsbeschränkt...",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Nuveq GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Oliver Menden Steuerberater Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "OPALITE GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "OtterShape UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "P2 Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PA26 Beteiligungen UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "PARAMEMO GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PDA Joshu UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Petrichor Advanced Materials UG (haftungsbeschränk...",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Petrina Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Phimaja GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pour La Famille Studios UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Pure Clean Germany GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PV CYCLE Deutschland GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "QuPuRa Service GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ramudden BVS GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RDSW UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Reinigungsteufel Fay & Team Beata Fay e.K.",
+   "gericht": "Köln",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Relayfields GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "REVISCON WIEHL GmbH Wirtschaftsprüfungsgesellschaf...",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RH Holding UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "RHJ Global GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Robowerq UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Rotarius und Faßbender Beteiligung UG (haftungsbes...",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "RoyalRide 24 GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RR Design GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Rundbetreuung GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RundumVersorgt Rhein-Erft GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "S. R. Beteiligungs GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "S. R. Betreuung mit Herz GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SAFU UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Sali GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sanergy Immobilien GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Savage Beauty GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SCM Entertainment GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sebastian Kast e.K.",
+   "gericht": "Köln",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Shahs Halal Food Reeperbahn GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SHB Brandschutz e.K.",
+   "gericht": "Köln",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Shokunin Katagi Industries GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SignalPeak UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Simplex FM GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SME Capital GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Solar Nation EMB GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sound & Light Vision SLV GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Steffen Kuhnert GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sterna GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "STRABAG Hold Estate Eutin Verwaltungs GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "strassec GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Stratos XCVI Invest UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Su-Et Lebensmittel GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SVC GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TA Tribal Adventures UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "TB Engineering UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "TD Handel GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TH Holding UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "The Cube Padel Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "The Q 3 Immobilien UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Thepas Solution GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Tiebfau M GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Tillmann und Buchner UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Tixcore UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "tridion Systems GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TTM GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "UHB Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VALOR security GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Vame GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Vectoris Betriebsgesellschaft mbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Vectra Projektservice GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Vespunia Services GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ViS Holding GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VIS-EAGLES security GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VT Elektro GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Warm Energy Invest UG (haftungsbeschränkt) & Co. K...",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "WeBondit UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "weitwinkelmedia GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "WESTWACHE24 GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "WeylChem Advanced Materials GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Windkontor 3 GmbH & Co. KG",
+   "gericht": "Köln",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Winkler Invest Holding UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Wombara Holding UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "WOODIX UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Xpect.Systems GmbH",
+   "gericht": "Köln",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Yellow CM UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Yin & Jan Media UG (haftungsbeschränkt)",
+   "gericht": "Köln",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "6-sense automation GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AI Steering Academy GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AJ Tiefbau UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Asia Food Cult GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Auth HaNoBe Beteiligung UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AVOBIT GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Domusa Freisenbruch GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Energiespeicher Krefeld Linn GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ETL Winz & Kollegen GmbH Steuerberatungsgesellscha...",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "EventureLabs UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Frai Immobilien Management GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Galabau Hasos GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Geier Holding GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gerke Beteiligungs GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GURK Holding GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gurk Media & Sports GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hido UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "HolzHeimat Giller Höfe GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hoofgold Immobilien UG (haftungsbeschränkt) & Co....",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "IEI Technology GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Inter Transit UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "JP Steuerberatungsgesellschaft mbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Jungermann Verwaltungs GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "K&L Management & Beteiligungs GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "kAInd UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "kom.KID systems UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Lammertz-Elektrotechnik Niederrhein GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Meggie Petfood UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MoTi GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MUALI UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Nexus Denkwerk GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ORIVÉ UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Ouzounis Consulting GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Polherz GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Prime Ride UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Rheinland Bedachungen DM UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Serenity Properties GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "T Plus T Bau UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Verde Rocho GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "VESTARA GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Webflink UG (haftungsbeschränkt)",
+   "gericht": "Krefeld",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Wertkontor Rheinland Verwaltungs GmbH",
+   "gericht": "Krefeld",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wolfgang Engels - Bikes Only e.K.",
+   "gericht": "Krefeld",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "CreativeShop GmbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CST Immobilien GmbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DarlehensWerk Verwaltungs GmbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Gottschalk Verwaltungs-KG",
+   "gericht": "Lemgo",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "incluedo:holding GmbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lympria GmbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MAMI Holding GmbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MAMI Immobilien GmbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "moto Software GmbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ReLife Recycling GmbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RM Montage UG (haftungsbeschränkt)",
+   "gericht": "Lemgo",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "SALY GmbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Schönhagen Grün & Grund UG (haftungsbeschränkt)",
+   "gericht": "Lemgo",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "STB partners Rechtsanwaltsgesellschaft mbH",
+   "gericht": "Lemgo",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AO Digital Solutions UG (haftungsbeschränkt)",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "AS Rail GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ataman e.K.",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "AUNDE Group IT Services GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Aurevia Holding GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Basalla GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bedachungen Pascal Awe e.K.",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "BLN Gleissicherung GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bockelmann Capital VV GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BONUM International Filmvertrieb UG (haftungsbesch...",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Brennstoffe Woltery GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CheckBox GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Claßen Verwaltungs UG (haftungsbeschränkt) & Co. K...",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "CordiVivo Holding GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Corsten Vermögensverwaltungs GmbH & Co. KG",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "CT Energy Solutions GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DEMUE Immobilienmanagement GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Donana e.K.",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Dürselen Wohnungsgesellschaft mbH & Co. KG",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "EK Transport GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ekatronix OHG",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "OHG"
+  },
+  {
+   "firma": "Engenhorst GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "EXEC´S Hex Labs GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Faustmann Immobilienservice UG (haftungsbeschränkt...",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Foodlarya e.K",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "IMPULS Steuerberatungsgesellschaft mbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ITF Injektionstechnik Flecken GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Josten Business Solutions UG (haftungsbeschränkt)",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Kanaan Immobilien GmbH & Co. KG",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Kirschbaum Spielstätten GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lidl Zweite Vertriebs-GmbH & Co. KG",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "LoireLabs UG (haftungsbeschränkt)",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Lueoda GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Marcel Willmsen e.K",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "MerClean UG (haftungsbeschränkt)",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Meridian Holding GmbH & Co. KG",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "MF Holding GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MMM Holdco GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Molls & Franken GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nitzschke Immobilien KG",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "Nöken GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ph. Liedgens Beteiligungen UG (haftungsbeschränkt)",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "PKwadraat GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PKwadraat Holding GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Plan B Asset GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Schotes + Schnitzler Projektentwicklung GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SoftVisor GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SURFENIX e.K., Inhaberin Rabea Schumann",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "TAUF Roth-Noris GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TTA Dienstleistungen UG (haftungsbeschränkt)",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Vanpoels Technik und Service GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Victoria Riße Gartenträume e.K.",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "W&G Immobilien GmbH",
+   "gericht": "Mönchengladbach",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AGO Holding UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Aion UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Artzinger Grundbesitz Verwaltungs GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Blumenbecker System-Engineering GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Boja KG",
+   "gericht": "Münster",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "Bölling & Partners GmbH",
+   "gericht": "Münster",
+   "rechtsform": "Partnerschaft (PartG/mbB)"
+  },
+  {
+   "firma": "BusinessFlow UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "ChriBo Invest UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Connetti Management UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Delta Carline GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DSC Holding UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Extensio Projekt Lithara GmbH & Co. KG",
+   "gericht": "Münster",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "GeKo-Tec GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "GRÖ Holding GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Grünwert Deutschland GmbH & Co. KG",
+   "gericht": "Münster",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Grünwert-Marken GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Harmann Consulting GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Hiltruper Hof GmbH & Co. KG",
+   "gericht": "Münster",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Holstein Forum Rinderzucht GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kaiser Verwaltungs GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kaleido GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kfz Meisterbetrieb Thorsten Ahlhorn e.K.",
+   "gericht": "Münster",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Klassendienst UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "KSX4 Capital UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MaJuGo Holding UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Mathi & Mohana Immobilien UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Mirabilis gemeinnützige GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MPE Holding GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MPS Geschäftsführungs-GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Münster Kanalufer GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "NextNow GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "NOLA Service GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "office people Personalmanagement GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Phinius Möbeldesign GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rehbaum Kretschmer Versicherungsmakler GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ReInvest G108 GmbH & Co. KG",
+   "gericht": "Münster",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "ReInvest G108 GP GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RGN Services GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rheinsee 2025. V V GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rheinsee 2026. V V GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sander Holding GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Scheller Verwaltungs GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SeMa Immobilien GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Staikos Immobilien UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Stockmann Grundbesitz Verwaltungs UG (haftungsbesc...",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Superhelium GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "synvert GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TEEnJOY GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Third Space GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Velucera Cosmetics UG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "W19 GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Westfalen Real Estate GmbH & Co. KG",
+   "gericht": "Münster",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Westfalen Real Estate Verwaltungs GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "wiButler GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wild Roots Education gUG (haftungsbeschränkt)",
+   "gericht": "Münster",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "ZEB CNC Concept GmbH",
+   "gericht": "Münster",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Adumo Personal GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ALPCC Capital UG (haftungsbeschränkt) & Co. KG",
+   "gericht": "Neuss",
+   "rechtsform": "UG & Co. KG"
+  },
+  {
+   "firma": "Autoservice Polat Dormagen GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BKA Living UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Breuer & Seiwert Beteiligungs GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BRKC Capital UG (haftungsbeschränkt) & Co. KG",
+   "gericht": "Neuss",
+   "rechtsform": "UG & Co. KG"
+  },
+  {
+   "firma": "BSt Next GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CB Advantage Holding GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Comax Dach GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "COMCO Portfolio Service GmbH & Co. KG",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Crienen Beteiligungs UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "CTD 2020 KG",
+   "gericht": "Neuss",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "De Baukonzept UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DiePersonaler GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DS Invest Holding UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "E. Schwan GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "EMILY Kindertagesstätten gGmbH",
+   "gericht": "Neuss",
+   "rechtsform": "gGmbH"
+  },
+  {
+   "firma": "EuroHairMed Haartransplantationen GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Flowgarant GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Food & Fun VDA GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "For What's Next - The JxT Collective UG (haftungsb...",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "GoodQuest IT Solutions GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ITA International Travel Agency UG (haftungsbeschr...",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "JLT Estates GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KAIA Shapes GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KBR UG (haftungsbeschränkt) & Co. KG",
+   "gericht": "Neuss",
+   "rechtsform": "UG & Co. KG"
+  },
+  {
+   "firma": "KLF Holding UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Koenigs Beteiligungs UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Lakis Green Energy GmbH & Co. KG",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Likabau UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Maasewers Verwaltung GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Maasewers zweite Verwaltung GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Navitana GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "NMJ Vermögensverwaltung UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Pflegedienst Bernstein Düsseldorf GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Poisea UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Reguly GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rhineland Invest GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "S&A Quartier Wersten GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "SEA Immobilien GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Seelenpinsel Zeit UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Social Nova UG (haftungsbeschränkt)",
+   "gericht": "Neuss",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Topal Forstservice GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "uFlow Digital Finn Helmdach e.K.",
+   "gericht": "Neuss",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "VALCORE GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wabbels GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Weiss Holding GmbH",
+   "gericht": "Neuss",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Aatal-Pflege UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Altemeier Immobilien Beteiligungs GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Automatic24 UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Backoffice AS UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "BaLi Energie GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BaLi Power 1 GmbH & Co. KG",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Baumacht Software GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Benkendorf Holding GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Brandschutz Neuhaus GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Christuskirche Störmede Verwaltungs-UG (haftungsbe...",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "CONRORA UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Dazwan Grün UG (haftungsbeschränkt).",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "EA Holding UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Eggetrans GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Evolaris x 10 GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Falkenstein Verwaltungs GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Franz Bracht Service GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Glanzleistung UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Go-Round GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HHS-Services GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "InnoZent Innovationsgesellschaft mbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "iworx gmbh",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "J+L Schaperdot Besitz UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Jens Meiners e.K.",
+   "gericht": "Paderborn",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Johannes Josef Vössing Beteiligungs GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kiskemper Holding UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Kleeblatt GmbH Mobile Alten- und Krankenpflege",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kosche LEH Erwitte GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "L3 Wohnungsgesellschaft UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MBC UG (haftungsbeschränkt) & Co. KG",
+   "gericht": "Paderborn",
+   "rechtsform": "UG & Co. KG"
+  },
+  {
+   "firma": "MBC Verwaltungs UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MerhabaTech UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Michael Schmidt Verwaltungs UG (haftungsbeschränkt...",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MS Kapital & Investment UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Mukkelich GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Penkow Holding GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Peters Vermögensverwaltung KG",
+   "gericht": "Paderborn",
+   "rechtsform": "KG"
+  },
+  {
+   "firma": "Pflegekreis Paderborn GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Putziger Synergy UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Radine Planungsgesellschaft mbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Regelungstechnik OWL GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rehkämper Holding GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TENABLY UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "TRIATOS NewCo10 UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Wahl Holding UG (haftungsbeschränkt)",
+   "gericht": "Paderborn",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Windenergie Borlinghausen Helmern Nord II GmbH & C...",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Windenergie Brakel III GmbH & Co. KG",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Windenergie Bredenborn II GmbH & Co. KG",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Windenergie Busstolle GmbH & Co. KG",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Windenergie Greinberg II GmbH & Co. KG",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "XePulse GmbH",
+   "gericht": "Paderborn",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Aero e.K.",
+   "gericht": "Recklinghausen",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Anderbrügge Sports GmbH",
+   "gericht": "Recklinghausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DD ALU DESIGN GmbH",
+   "gericht": "Recklinghausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Elektro Bruns Herten GmbH",
+   "gericht": "Recklinghausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Filiz Asset Management UG (haftungsbeschränkt)",
+   "gericht": "Recklinghausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Getränkesupermarkt Kwiaton e.K.",
+   "gericht": "Recklinghausen",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Globus Camp Immo GmbH",
+   "gericht": "Recklinghausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HAKO Transporte & Handel UG (haftungsbeschränkt)",
+   "gericht": "Recklinghausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "HydroIntegro GmbH",
+   "gericht": "Recklinghausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kopfsache GmbH",
+   "gericht": "Recklinghausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KSC Gewerbeimmobilien UG (haftungsbeschränkt)",
+   "gericht": "Recklinghausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "KULT Service GmbH",
+   "gericht": "Recklinghausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pierron Invest GmbH",
+   "gericht": "Recklinghausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sen AluDesign GmbH",
+   "gericht": "Recklinghausen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "T.T.R. Service UG (haftungsbeschränkt)",
+   "gericht": "Recklinghausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Toycollector UG (haftungsbeschränkt)",
+   "gericht": "Recklinghausen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "1450 Beteiligungs GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "53 innovate UG (haftungsbeschränkt)",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "A&S Projekt GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "activaTec GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Allevion GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Appel Jojo GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Automation-Much GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BESO Fitness GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "BMC Holding GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "CS WIELER Verwaltung GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "DORUK SHK GmbH & Co. KG",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "DORUK Verwaltungs-GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Entropi1076 UG (haftungsbeschränkt)",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Eubel Beteiligungs GmbH & Co. KG",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Eubel Grundbesitz GmbH & Co. KG",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Eventadore UG (haftungsbeschränkt)",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Fernholz Capital GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Foilhouse Trading UG (haftungsbeschränkt)",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Garten- und Landschaftsbau Knipp e.K.",
+   "gericht": "Siegburg",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Heritage Prime Butchery GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HLK GmbH Steuerberatungsgesellschaft",
+   "gericht": "Siegburg",
+   "rechtsform": "Partnerschaft (PartG/mbB)"
+  },
+  {
+   "firma": "Innoju GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "JE Agrar Verwaltungs GmbH Usedom",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Klamke Schildersysteme e.K.",
+   "gericht": "Siegburg",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Krings Projektentwicklung GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Marleen Fritzsche e.K.",
+   "gericht": "Siegburg",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "ML-1450 Beteiligungs GmbH & Co.KG",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "MRG Gebäudeservice UG (haftungsbeschränkt)",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MVZ Kieferorthopädie Seelscheid GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nuredini GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Oliver Bartsch GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "OlPaKa Eventwerk GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "P.I. Bau und Sanierung UG (haftungsbeschränkt)",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "paneello GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "polarstack GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Preventionhub GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "QW Wassertechnik GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rheinisches Alltags Team UG (haftungsbeschränkt)",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Röben & Kloevekorn Consulting UG (haftungsbeschrän...",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Schreibbüro von Negelein e.K.",
+   "gericht": "Siegburg",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "SNX Solutions UG (haftungsbeschränkt)",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Strategixx GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "T+H Zerspanung GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TE Besitz UG (haftungsbeschränkt) & Co. KG",
+   "gericht": "Siegburg",
+   "rechtsform": "UG & Co. KG"
+  },
+  {
+   "firma": "The Pavilium Company UG (haftungsbeschränkt)",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Udets Veranstaltungsservice UG (haftungsbeschränkt...",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "VOi Verwaltungs GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "vosslohconsulting GmbH",
+   "gericht": "Siegburg",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wahlefeld Friseur UG (haftungsbeschränkt)",
+   "gericht": "Siegburg",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Atelink GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Besch GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bürgerwindpark RothaarWind II GmbH & Co. KG",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Craft57 UG (haftungsbeschränkt)",
+   "gericht": "Siegen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DBT-Solar UG (haftungsbeschränkt)",
+   "gericht": "Siegen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "DS Immobilien GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ELENHO UG (haftungsbeschränkt)",
+   "gericht": "Siegen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Haus 4 Immobilienverwaltung GmbH & Co. KG",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Kurzschluß Schneider GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Laytancis GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "luma holding GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "M.E.N.SCH. Holding GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Meliora AI UG (haftungsbeschränkt)",
+   "gericht": "Siegen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MFG Rheinland Verwaltungs-GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MNS Holding UG (haftungsbeschränkt)",
+   "gericht": "Siegen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "nahkauf Christian Meier e.K.",
+   "gericht": "Siegen",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Pizzeria Torino e.K.",
+   "gericht": "Siegen",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Praximum GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "RGP Orania Steuerberatungsgesellschaft mbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Stinner & Stader UG (haftungsbeschränkt)",
+   "gericht": "Siegen",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Tanke und Schrauberei Maiwald e. K.",
+   "gericht": "Siegen",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Windpark Berleburg Ost GmbH & Co. KG",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Windpark Berleburg-Erndtebrück Verwaltungs GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "WOLLiSA Holding GmbH",
+   "gericht": "Siegen",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AKAR Gusstechnik GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "AlltagCare UG (haftungsbeschränkt)",
+   "gericht": "Steinfurt",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Appelganz Holding GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Böhm Verwaltungs GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Borowski & Sasse GmbH & Co. KG",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "BU Power Sourcing GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Campou UG (haftungsbeschränkt)",
+   "gericht": "Steinfurt",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "courthall Verwaltung GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "excosol Engineers GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FL Projekt XI GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "FL Projekt XII GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Frame4 Holding GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "got IT GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "HD Ventures UG (haftungsbeschränkt)",
+   "gericht": "Steinfurt",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Kampfmittelbeseitigung Böhm GmbH & Co. KG",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Kfz Protte Verwaltungs-GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Kr3do GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "KTP Planungsgesellschaft mbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lessingstraße Bickenbach GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lindenhotel UG (haftungsbeschränkt)",
+   "gericht": "Steinfurt",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MC Chemielogistik GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MC Immobilien GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "MF Beteiligungs UG (haftungsbeschränkt)",
+   "gericht": "Steinfurt",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "MH - Grundstücks GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Micke Verwaltungs-GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "OakWoodHill Real Estate A GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ostkotte Immobilien GmbH & Co. KG",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Peter Weilke Familienholding GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "PETIT BATEAU Kinderbekleidung GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "POLDERO UG (haftungsbeschränkt)",
+   "gericht": "Steinfurt",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "RGV Praktika und Reisen GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "rize holding GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rotmainauen Wohnbau GmbH & Co. KG",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Salvethal UG (haftungsbeschränkt)",
+   "gericht": "Steinfurt",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "SC Holding GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Schäfer Verwaltungs UG (haftungsbeschränkt)",
+   "gericht": "Steinfurt",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "TOP SOLUTIONS UG (haftungsbeschränkt)",
+   "gericht": "Steinfurt",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Yoga Centrum Rheine GmbH",
+   "gericht": "Steinfurt",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ahuraa UG (haftungsbeschränkt)",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Baubad GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Billy John´s Reisemobilwelt e.K",
+   "gericht": "Wuppertal",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Blitz Glanz Reinigung GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bononia Management GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Bucak Fleisch- und Geflügelhandel GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "cisko GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "clevermieten Vermittlungsgesellschaft mbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Cordewener Beteiligungs UG (haftungsbeschränkt)",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Gas Application and Services Kai Meis UG (haftungs...",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Greifix GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Helmer Haustechnik GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "ID BELTS GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Inkk GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "irot UG (haftungsbeschränkt)",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "KFZ Warzecha e.K.",
+   "gericht": "Wuppertal",
+   "rechtsform": "e.K. (Einzelkaufmann)"
+  },
+  {
+   "firma": "Kim Wermelskirchen Holding UG (haftungsbeschränkt)...",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Lapinski Verwaltungs GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Lars Industries Holding GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "M & M Transporte UG (haftungsbeschränkt)",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Maiers UG (haftungsbeschränkt)",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Mewes Vermietung und Verpachtung GmbH & Co. KG",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Mewes Verwaltungs GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Mission: Cyber Resilienz UG (haftungsbeschränkt)",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Mosaic Connect GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "NORDA 1 Akquisitions GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Nordiva UG (haftungsbeschränkt)",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Nori Tief- und Hochbau GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "OBS Infrabau GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Pizzeria Gardasee GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Projekt-Service Weile GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Property Verwaltung GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Rojin Transporte UG (haftungsbeschränkt)",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Röntgen 6 UG (haftungsbeschränkt)",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Salus Ingenieurbüro GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sanftwerk UG (haftungsbeschränkt)",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Siebeck Armaturen Service GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Sperling Invest GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Stelavia Holding GmbH & Co. KG",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Tavlo GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "TN Verwaltung NRW GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Torben Wermelskirchen Holding UG (haftungsbeschrän...",
+   "gericht": "Wuppertal",
+   "rechtsform": "UG (haftungsbeschränkt)"
+  },
+  {
+   "firma": "Über den Berg GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Ülger Travel GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Unfuq Capital GmbH & Co. KG",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Westerbock Gebäudeservice GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wimedo Personal GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Winter Immobilien GmbH & Co.KG",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH & Co. KG"
+  },
+  {
+   "firma": "Wolfsberg Sicherheit und Service GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  },
+  {
+   "firma": "Wüsthof International GmbH",
+   "gericht": "Wuppertal",
+   "rechtsform": "GmbH"
+  }
+ ]
+}
