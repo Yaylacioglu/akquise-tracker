@@ -1,6 +1,15 @@
 {
  "listen": [
   {
+   "datei": "2026-12-07.json",
+   "kw": 50,
+   "jahr": 2026,
+   "stand": "2026-12-04",
+   "erstellt": "2026-12-07",
+   "anzahl": 1980,
+   "neu": 643
+  },
+  {
    "datei": "2026-11-30.json",
    "kw": 49,
    "jahr": 2026,
@@ -145,5 +154,5 @@
    "neu": null
   }
  ],
- "aktualisiert": "2026-11-30"
+ "aktualisiert": "2026-12-07"
 }
